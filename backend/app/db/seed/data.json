@@ -1,0 +1,607 @@
+{
+  "users": [
+    {
+      "username": "alice",
+      "email": "alice@example.com",
+      "password": "password"
+    },
+    {
+      "username": "bob",
+      "email": "bob@example.com",
+      "password": "password"
+    },
+    {
+      "username": "charlie",
+      "email": "charlie@example.com",
+      "password": "password"
+    }
+  ],
+  "plans": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "title": "Beginner Full Body",
+      "description": "Low-impact total body conditioning.",
+      "difficulty": 1,
+      "is_endless": false
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "title": "Upper Body Strength",
+      "description": "Push and pull intervals for arms, chest, and back.",
+      "difficulty": 2,
+      "is_endless": false
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "title": "Lower Body Builder",
+      "description": "Leg and glute focused strength circuit.",
+      "difficulty": 2,
+      "is_endless": false
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "title": "HIIT Cardio Blast",
+      "description": "Fast-paced intervals with short recoveries.",
+      "difficulty": 4,
+      "is_endless": false
+    },
+    {
+      "id": 5,
+      "user_id": 2,
+      "title": "Core Stability",
+      "description": "Controlled core work for trunk strength.",
+      "difficulty": 2,
+      "is_endless": false
+    },
+    {
+      "id": 6,
+      "user_id": 2,
+      "title": "Mobility Reset",
+      "description": "Gentle movement for flexibility and recovery.",
+      "difficulty": 1,
+      "is_endless": false
+    },
+    {
+      "id": 7,
+      "user_id": 3,
+      "title": "Endurance Ride",
+      "description": "Steady-state conditioning with tempo pushes.",
+      "difficulty": 3,
+      "is_endless": false
+    },
+    {
+      "id": 8,
+      "user_id": 3,
+      "title": "Tabata Burner",
+      "description": "Eight-round high-intensity tabata protocol.",
+      "difficulty": 5,
+      "is_endless": false
+    },
+    {
+      "id": 9,
+      "user_id": 3,
+      "title": "Strength Ladder",
+      "description": "Progressive strength intervals with increasing work.",
+      "difficulty": 4,
+      "is_endless": false
+    },
+    {
+      "id": 10,
+      "user_id": 1,
+      "title": "Recovery Stretch",
+      "description": "Short stretching session for cooldown days.",
+      "difficulty": 1,
+      "is_endless": false
+    }
+  ],
+  "planned_intervals": [
+    {
+      "id": 1,
+      "plan_id": 1,
+      "name": "March in Place",
+      "phase_type": "warmup",
+      "description": "Raise your heart rate with an easy marching cadence.",
+      "order": 1,
+      "duration": 120
+    },
+    {
+      "id": 2,
+      "plan_id": 1,
+      "name": "Bodyweight Squats",
+      "phase_type": "work",
+      "description": "Build lower-body strength with controlled squat reps.",
+      "order": 2,
+      "duration": 180
+    },
+    {
+      "id": 3,
+      "plan_id": 1,
+      "name": "Incline Push Ups",
+      "phase_type": "work",
+      "description": "Practice upper-body pressing from an elevated surface.",
+      "order": 3,
+      "duration": 150
+    },
+    {
+      "id": 4,
+      "plan_id": 1,
+      "name": "Easy Stretch",
+      "phase_type": "cooldown",
+      "description": "Ease tension with relaxed full-body stretching.",
+      "order": 4,
+      "duration": 120
+    },
+    {
+      "id": 5,
+      "plan_id": 2,
+      "name": "Arm Circles",
+      "phase_type": "warmup",
+      "description": "Warm the shoulders with small and controlled circles.",
+      "order": 1,
+      "duration": 90
+    },
+    {
+      "id": 6,
+      "plan_id": 2,
+      "name": "Push Ups",
+      "phase_type": "work",
+      "description": "Train chest, shoulders, and triceps with steady reps.",
+      "order": 2,
+      "duration": 180
+    },
+    {
+      "id": 7,
+      "plan_id": 2,
+      "name": "Bent Over Rows",
+      "phase_type": "work",
+      "description": "Strengthen the back by pulling the elbows behind you.",
+      "order": 3,
+      "duration": 180
+    },
+    {
+      "id": 8,
+      "plan_id": 2,
+      "name": "Shoulder Taps",
+      "phase_type": "work",
+      "description": "Hold a plank while alternating controlled shoulder taps.",
+      "order": 4,
+      "duration": 120
+    },
+    {
+      "id": 9,
+      "plan_id": 2,
+      "name": "Chest Opener",
+      "phase_type": "cooldown",
+      "description": "Release the chest and shoulders after upper-body work.",
+      "order": 5,
+      "duration": 90
+    },
+    {
+      "id": 10,
+      "plan_id": 3,
+      "name": "Glute Bridges",
+      "phase_type": "warmup",
+      "description": "Activate the glutes and hips before lower-body work.",
+      "order": 1,
+      "duration": 120
+    },
+    {
+      "id": 11,
+      "plan_id": 3,
+      "name": "Reverse Lunges",
+      "phase_type": "work",
+      "description": "Step back into alternating lunges for legs and balance.",
+      "order": 2,
+      "duration": 180
+    },
+    {
+      "id": 12,
+      "plan_id": 3,
+      "name": "Wall Sit",
+      "phase_type": "work",
+      "description": "Hold a seated wall position to challenge the quads.",
+      "order": 3,
+      "duration": 120
+    },
+    {
+      "id": 13,
+      "plan_id": 3,
+      "name": "Calf Raises",
+      "phase_type": "work",
+      "description": "Lift and lower through the ankles to train the calves.",
+      "order": 4,
+      "duration": 120
+    },
+    {
+      "id": 14,
+      "plan_id": 3,
+      "name": "Hamstring Stretch",
+      "phase_type": "cooldown",
+      "description": "Lengthen the backs of the legs with gentle stretching.",
+      "order": 5,
+      "duration": 120
+    },
+    {
+      "id": 15,
+      "plan_id": 4,
+      "name": "Jump Rope",
+      "phase_type": "warmup",
+      "description": "Use light bouncing steps to prepare for cardio intervals.",
+      "order": 1,
+      "duration": 120
+    },
+    {
+      "id": 16,
+      "plan_id": 4,
+      "name": "Burpees",
+      "phase_type": "work",
+      "description": "Move quickly through a full-body squat, plank, and jump.",
+      "order": 2,
+      "duration": 45
+    },
+    {
+      "id": 17,
+      "plan_id": 4,
+      "name": "Rest",
+      "phase_type": "rest",
+      "description": "Catch your breath and prepare for the next hard effort.",
+      "order": 3,
+      "duration": 30
+    },
+    {
+      "id": 18,
+      "plan_id": 4,
+      "name": "Mountain Climbers",
+      "phase_type": "work",
+      "description": "Drive the knees forward from a plank at a fast pace.",
+      "order": 4,
+      "duration": 45
+    },
+    {
+      "id": 19,
+      "plan_id": 4,
+      "name": "Rest",
+      "phase_type": "rest",
+      "description": "Recover briefly while keeping your body ready to move.",
+      "order": 5,
+      "duration": 30
+    },
+    {
+      "id": 20,
+      "plan_id": 4,
+      "name": "High Knees",
+      "phase_type": "work",
+      "description": "Run in place with quick steps and high knee drive.",
+      "order": 6,
+      "duration": 45
+    },
+    {
+      "id": 21,
+      "plan_id": 4,
+      "name": "Walk It Out",
+      "phase_type": "cooldown",
+      "description": "Bring your heart rate down with an easy walking pace.",
+      "order": 7,
+      "duration": 120
+    },
+    {
+      "id": 22,
+      "plan_id": 5,
+      "name": "Dead Bug",
+      "phase_type": "warmup",
+      "description": "Brace the core while moving opposite arms and legs.",
+      "order": 1,
+      "duration": 90
+    },
+    {
+      "id": 23,
+      "plan_id": 5,
+      "name": "Forearm Plank",
+      "phase_type": "work",
+      "description": "Hold a strong plank position from the forearms.",
+      "order": 2,
+      "duration": 90
+    },
+    {
+      "id": 24,
+      "plan_id": 5,
+      "name": "Side Plank Left",
+      "phase_type": "work",
+      "description": "Brace the left side body in a stable side plank.",
+      "order": 3,
+      "duration": 60
+    },
+    {
+      "id": 25,
+      "plan_id": 5,
+      "name": "Side Plank Right",
+      "phase_type": "work",
+      "description": "Brace the right side body in a stable side plank.",
+      "order": 4,
+      "duration": 60
+    },
+    {
+      "id": 26,
+      "plan_id": 5,
+      "name": "Hollow Hold",
+      "phase_type": "work",
+      "description": "Maintain a rounded hollow position to challenge the abs.",
+      "order": 5,
+      "duration": 60
+    },
+    {
+      "id": 27,
+      "plan_id": 5,
+      "name": "Child Pose",
+      "phase_type": "cooldown",
+      "description": "Relax the back, hips, and shoulders with slow breathing.",
+      "order": 6,
+      "duration": 90
+    },
+    {
+      "id": 28,
+      "plan_id": 6,
+      "name": "Neck Rolls",
+      "phase_type": "warmup",
+      "description": "Move the neck gently to release stiffness before mobility.",
+      "order": 1,
+      "duration": 60
+    },
+    {
+      "id": 29,
+      "plan_id": 6,
+      "name": "Cat Cow",
+      "phase_type": "mobility",
+      "description": "Flow through spinal flexion and extension on hands and knees.",
+      "order": 2,
+      "duration": 120
+    },
+    {
+      "id": 30,
+      "plan_id": 6,
+      "name": "Worlds Greatest Stretch",
+      "phase_type": "mobility",
+      "description": "Open the hips, hamstrings, and upper back in a deep lunge.",
+      "order": 3,
+      "duration": 180
+    },
+    {
+      "id": 31,
+      "plan_id": 6,
+      "name": "Hip Circles",
+      "phase_type": "mobility",
+      "description": "Move the hips through smooth circles to improve range.",
+      "order": 4,
+      "duration": 120
+    },
+    {
+      "id": 32,
+      "plan_id": 6,
+      "name": "Deep Breathing",
+      "phase_type": "cooldown",
+      "description": "Slow your breathing to settle the body after mobility work.",
+      "order": 5,
+      "duration": 120
+    },
+    {
+      "id": 33,
+      "plan_id": 7,
+      "name": "Easy Spin",
+      "phase_type": "warmup",
+      "description": "Pedal at a relaxed pace to warm up the legs.",
+      "order": 1,
+      "duration": 300
+    },
+    {
+      "id": 34,
+      "plan_id": 7,
+      "name": "Tempo Block One",
+      "phase_type": "work",
+      "description": "Hold a steady moderate effort for the first tempo block.",
+      "order": 2,
+      "duration": 600
+    },
+    {
+      "id": 35,
+      "plan_id": 7,
+      "name": "Recovery Spin",
+      "phase_type": "rest",
+      "description": "Reduce resistance and pedal easily between tempo blocks.",
+      "order": 3,
+      "duration": 180
+    },
+    {
+      "id": 36,
+      "plan_id": 7,
+      "name": "Tempo Block Two",
+      "phase_type": "work",
+      "description": "Return to a controlled tempo effort for the second block.",
+      "order": 4,
+      "duration": 600
+    },
+    {
+      "id": 37,
+      "plan_id": 7,
+      "name": "Cooldown Spin",
+      "phase_type": "cooldown",
+      "description": "Pedal lightly to lower effort and finish the ride.",
+      "order": 5,
+      "duration": 300
+    },
+    {
+      "id": 38,
+      "plan_id": 8,
+      "name": "Dynamic Warmup",
+      "phase_type": "warmup",
+      "description": "Prepare the joints and muscles with active movement.",
+      "order": 1,
+      "duration": 180
+    },
+    {
+      "id": 39,
+      "plan_id": 8,
+      "name": "Squat Jumps",
+      "phase_type": "work",
+      "description": "Explode upward from a squat and land with control.",
+      "order": 2,
+      "duration": 20
+    },
+    {
+      "id": 40,
+      "plan_id": 8,
+      "name": "Rest",
+      "phase_type": "rest",
+      "description": "Pause briefly before the next Tabata effort.",
+      "order": 3,
+      "duration": 10
+    },
+    {
+      "id": 41,
+      "plan_id": 8,
+      "name": "Skater Hops",
+      "phase_type": "work",
+      "description": "Hop laterally from side to side with quick balance resets.",
+      "order": 4,
+      "duration": 20
+    },
+    {
+      "id": 42,
+      "plan_id": 8,
+      "name": "Rest",
+      "phase_type": "rest",
+      "description": "Take a short reset while keeping your posture tall.",
+      "order": 5,
+      "duration": 10
+    },
+    {
+      "id": 43,
+      "plan_id": 8,
+      "name": "Plank Jacks",
+      "phase_type": "work",
+      "description": "Jump the feet in and out from a strong plank.",
+      "order": 6,
+      "duration": 20
+    },
+    {
+      "id": 44,
+      "plan_id": 8,
+      "name": "Rest",
+      "phase_type": "rest",
+      "description": "Breathe and prepare for the final fast interval.",
+      "order": 7,
+      "duration": 10
+    },
+    {
+      "id": 45,
+      "plan_id": 8,
+      "name": "Fast Feet",
+      "phase_type": "work",
+      "description": "Move the feet rapidly in place with a light athletic stance.",
+      "order": 8,
+      "duration": 20
+    },
+    {
+      "id": 46,
+      "plan_id": 8,
+      "name": "Cooldown Walk",
+      "phase_type": "cooldown",
+      "description": "Walk at an easy pace to bring your heart rate down.",
+      "order": 9,
+      "duration": 120
+    },
+    {
+      "id": 47,
+      "plan_id": 9,
+      "name": "Joint Prep",
+      "phase_type": "warmup",
+      "description": "Prime the ankles, hips, shoulders, and wrists for lifting.",
+      "order": 1,
+      "duration": 120
+    },
+    {
+      "id": 48,
+      "plan_id": 9,
+      "name": "Goblet Squat Ladder",
+      "phase_type": "work",
+      "description": "Increase squat reps in a steady ladder pattern.",
+      "order": 2,
+      "duration": 180
+    },
+    {
+      "id": 49,
+      "plan_id": 9,
+      "name": "Push Press Ladder",
+      "phase_type": "work",
+      "description": "Drive weight overhead with legs and shoulders in sequence.",
+      "order": 3,
+      "duration": 180
+    },
+    {
+      "id": 50,
+      "plan_id": 9,
+      "name": "Row Ladder",
+      "phase_type": "work",
+      "description": "Build pulling volume with controlled row repetitions.",
+      "order": 4,
+      "duration": 180
+    },
+    {
+      "id": 51,
+      "plan_id": 9,
+      "name": "Easy Walk",
+      "phase_type": "cooldown",
+      "description": "Walk slowly to recover after the strength ladder.",
+      "order": 5,
+      "duration": 120
+    },
+    {
+      "id": 52,
+      "plan_id": 10,
+      "name": "Box Breathing",
+      "phase_type": "warmup",
+      "description": "Use equal-count breathing to settle into the session.",
+      "order": 1,
+      "duration": 120
+    },
+    {
+      "id": 53,
+      "plan_id": 10,
+      "name": "Forward Fold",
+      "phase_type": "stretch",
+      "description": "Fold forward gently to stretch the hamstrings and back.",
+      "order": 2,
+      "duration": 120
+    },
+    {
+      "id": 54,
+      "plan_id": 10,
+      "name": "Couch Stretch Left",
+      "phase_type": "stretch",
+      "description": "Open the left hip flexor and quad with a supported stretch.",
+      "order": 3,
+      "duration": 120
+    },
+    {
+      "id": 55,
+      "plan_id": 10,
+      "name": "Couch Stretch Right",
+      "phase_type": "stretch",
+      "description": "Open the right hip flexor and quad with a supported stretch.",
+      "order": 4,
+      "duration": 120
+    },
+    {
+      "id": 56,
+      "plan_id": 10,
+      "name": "Supine Twist",
+      "phase_type": "cooldown",
+      "description": "Rotate gently from the floor to relax the spine and hips.",
+      "order": 5,
+      "duration": 120
+    }
+  ]
+}
